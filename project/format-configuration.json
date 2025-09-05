@@ -1,0 +1,14 @@
+{
+    "object_1": {
+        "target_name": "iise-seoultech",
+        "target_link": "https://iise.seoultech.ac.kr/notice/faculty_announcements_/"
+    },
+    "slack_api": {
+        "token": 
+        "channel": 
+    },
+    "gcp_cloud_storage": {
+        "bucket_name": 
+        "pickle_name": 
+    }
+}
