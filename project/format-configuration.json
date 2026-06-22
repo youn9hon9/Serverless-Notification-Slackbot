@@ -1,14 +1,32 @@
 {
-    "object_1": {
-        "target_name": "iise-seoultech",
-        "target_link": "https://iise.seoultech.ac.kr/notice/faculty_announcements_/"
-    },
+    "sources": [
+        {
+            "id": "iise",
+            "target_name": "IISE 학과공지",
+            "target_link": "https://iise.seoultech.ac.kr/notice/faculty_announcements_",
+            "pickle_name": "iise.pickle",
+            "color": "#e74c3c"
+        },
+        {
+            "id": "coss",
+            "target_name": "COSS 공지",
+            "target_link": "https://coss.seoultech.ac.kr/community/notice",
+            "pickle_name": "coss.pickle",
+            "color": "#3498db"
+        },
+        {
+            "id": "matters",
+            "target_name": "학사공지",
+            "target_link": "https://www.seoultech.ac.kr/service/info/matters/",
+            "pickle_name": "matters.pickle",
+            "color": "#27ae60"
+        }
+    ],
     "slack_api": {
-        "token": 
-        "channel": 
+        "token": "YOUR_BOT_TOKEN",
+        "channel": "YOUR_CHANNEL_ID"
     },
     "gcp_cloud_storage": {
-        "bucket_name": 
-        "pickle_name": 
+        "bucket_name": "YOUR_BUCKET_NAME"
     }
 }

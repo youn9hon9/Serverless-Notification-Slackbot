@@ -36,7 +36,10 @@ gcp artifact storage에 docker image를 업로드한 후, cloud run tasks에 등
 
 
 ## Configuration Setting
-configuration.json에서 Slack token 값 및 채널 값 할당 필요.  GCP에서 Service Account Token 할당 후 cloudstorage_token.json으로 저장 필요.  
+`format-configuration.json`을 복사해 `project/configuration.json`을 만듭니다.  
+테스트 시에만 `slack_api.token`, `slack_api.channel`에 Bot Token·채널 ID를 넣으세요 (Git 커밋 금지).  
+`sources` 배열에 모니터링할 게시판 3곳(IISE, COSS, 학사공지)이 정의되어 있으며, 소스마다 GCS pickle 파일이 분리됩니다.  
+GCP Service Account 키는 `cloudstorage_token.json`으로 저장 필요.  
 dockerfile로 이미지 생성 후 gcp Artifact Registry 업로드(local에서 container 째로 사용해도 무방합니다.)  
 gcp cloud Run Jobs에 등록  
 gcp cloud scheduler로 생성한 cloud run jobs trigger 설정  
